@@ -1,7 +1,12 @@
 {
-  "last_updated": "2026-11-25",
-  "total_archives": 37,
+  "last_updated": "2026-12-02",
+  "total_archives": 38,
   "archives": [
+    {
+      "week": "2026-W49",
+      "date": "2026-12-02",
+      "count": 50
+    },
     {
       "week": "2026-W48",
       "date": "2026-11-25",
